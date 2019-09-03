@@ -1,4 +1,4 @@
-We want a productive, happy and agile community that can welcome new ideas, improve every process every year, and foster collaboration between groups with very different needs, interests and skills. We gain strength from diversity, and actively seek participation from those who enhance it. 
+At Code for Africa we believe in fostering a productive, happy and agile community that can welcome new ideas, improve every process every year, and foster collaboration between groups with very different needs, interests and skills. We gain strength from diversity, and actively seek participation from those who enhance it. 
 
 This code of conduct exists to ensure that diverse groups collaborate to mutual advantage and enjoyment. We expect it to be honoured by everyone who is a part of the Code for Africa online community.
 
